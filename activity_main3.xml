@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFF8E1">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFF8E1"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/imageView4"
+            android:layout_width="match_parent"
+            android:layout_height="230dp"
+            android:layout_gravity="top"
+            android:scaleType="fitXY"
+            app:srcCompat="@drawable/serving_flavor__crafted_with_care__1_" />
+
+        <TextView
+            android:id="@+id/textView6"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:gravity="center"
+            android:text="OUR HISTORY"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textView7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="RESTOREST was founded with a simple idea: to serve delicious, high-quality fast food that everyone can enjoy. Inspired by classic Western favorites like burgers, crispy fries, and refreshing beverages, RESTOREST began as a small concept focused on taste, freshness, and affordability."
+            android:textAlignment="center"
+            android:textSize="14sp" />
+
+        <ImageView
+            android:id="@+id/imageView5"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_gravity="top"
+            android:scaleType="fitXY"
+            app:srcCompat="@drawable/history_image1" />
+
+        <TextView
+            android:id="@+id/textView8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="Starting from a humble kitchen, RESTOREST quickly grew thanks to its commitment to using fresh ingredients and maintaining consistent flavor in every dish. Signature items like the Classic Burger, Cheesy Burger, and Big Burger became customer favorites, paired perfectly with golden French fries and fresh orange juice."
+            android:textAlignment="center"
+            android:textSize="14sp" />
+
+        <ImageView
+            android:id="@+id/imageView6"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_gravity="top"
+            android:scaleType="fitXY"
+            app:srcCompat="@drawable/history_image2" />
+
+        <TextView
+            android:id="@+id/textView9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="Over time, RESTOREST  evolved into a modern casual dining experience while staying true to its original mission — delivering simple, satisfying meals with great taste and friendly service. Today, RESTOREST continues to innovate its menu while keeping the classic flavors that customers love."
+            android:textAlignment="center"
+            android:textSize="14sp" />
+
+        <ImageView
+            android:id="@+id/imageView7"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_gravity="top"
+            android:scaleType="fitXY"
+            app:srcCompat="@drawable/history_image3" />
+
+        <TextView
+            android:id="@+id/textView17"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="25dp"
+            android:layout_marginTop="50dp"
+            android:gravity="center"
+            android:text="OUR DREAM COMPANY"
+            android:textAlignment="textStart"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnhistory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="50dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="@color/material_dynamic_neutral10"
+            android:text="@string/history_btn" />
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="20dp"
+            android:layout_gravity="center"
+            android:layout_margin="20dp"
+            android:text="© 2026 RESTOREST. All Rights Reserved." />
+
+    </LinearLayout>
+
+</ScrollView>
